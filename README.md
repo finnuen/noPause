@@ -1,3 +1,9 @@
+Direct download latest
+
+CRX            :  https://github.com/finnuen/noPause/releases/latest/download/noPause.crx
+
+load unpacked  :  https://github.com/finnuen/noPause/releases/latest/download/noPause.zip
+
 # noPause
 
 Keeps videos and music playing when you switch tabs — a Chromium extension.
